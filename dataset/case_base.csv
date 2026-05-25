@@ -1,0 +1,28 @@
+patid,stigma,family_apgar,fin_toxidity,solution,case_type,intervention_type
+1,Low,Low,Low,No Readmission,No Risk,0
+2,Low,Low,Moderate,No Readmission,No Risk,0
+3,Low,Low,High,Readmission,Single Risk Factor,3
+4,Low,Moderate,Low,No Readmission,No Risk,0
+5,Low,Moderate,Moderate,No Readmission,No Risk,0
+6,Low,Moderate,High,Readmission,Single Risk Factor,3
+7,Low,High,Low,Readmission,Single Risk Factor,2
+8,Low,High,Moderate,Readmission,Single Risk Factor,2
+9,Low,High,High,Readmission,Two Risk Factor Combination,6
+10,Moderate,Low,Low,No Readmission,No Risk,0
+11,Moderate,Low,Moderate,No Readmission,No Risk,0
+12,Moderate,Low,High,Readmission,Single Risk Factor,3
+13,Moderate,Moderate,Low,No Readmission,No Risk,0
+14,Moderate,Moderate,Moderate,No Readmission,No Risk,0
+15,Moderate,Moderate,High,Readmission,Single Risk Factor,3
+16,Moderate,High,Low,Readmission,Single Risk Factor,2
+17,Moderate,High,Moderate,Readmission,Single Risk Factor,2
+18,Moderate,High,High,Readmission,Two Risk Factor Combination,6
+19,High,Low,Low,Readmission,Single Risk Factor,1
+20,High,Low,Moderate,Readmission,Single Risk Factor,1
+21,High,Low,High,Readmission,Two Risk Factor Combination,5
+22,High,Moderate,Low,Readmission,Single Risk Factor,1
+23,High,Moderate,Moderate,Readmission,Single Risk Factor,1
+24,High,Moderate,High,Readmission,Two Risk Factor Combination,5
+25,High,High,Low,Readmission,Two Risk Factor Combination,4
+26,High,High,Moderate,Readmission,Two Risk Factor Combination,4
+27,High,High,High,Readmission,Three Risk Factor Combination,7

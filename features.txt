@@ -1,0 +1,3 @@
+stigma
+family_apgar
+fin_toxidity

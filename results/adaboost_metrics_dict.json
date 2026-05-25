@@ -1,0 +1,11 @@
+{
+    "model": "Adaboost",
+    "accuracy": "0.8280",
+    "precision": "0.8125",
+    "recall": "0.8478",
+    "f1_score": "0.8298",
+    "auc_roc": "0.9080",
+    "95% Conf.": "[0.7387, 0.8912]",
+    "McNemar\u2019s p-value": "1.0000",
+    "Remark:": "No diff btw Ada and Base (Ada)"
+}

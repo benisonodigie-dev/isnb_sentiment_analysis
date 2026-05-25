@@ -1,0 +1,11 @@
+{
+    "model": "SVM",
+    "accuracy": "0.6129",
+    "precision": "0.6087",
+    "recall": "0.6087",
+    "f1_score": "0.6087",
+    "auc_roc": "0.6908",
+    "95% Conf.": "[0.5113, 0.7055]",
+    "McNemar\u2019s p-value": "0.0012",
+    "Remark:": "Base (Adaboost) is Superior"
+}

@@ -1,0 +1,11 @@
+{
+    "model": "NB-SVM Stacking",
+    "accuracy": "0.5806",
+    "precision": "0.6296",
+    "recall": "0.3696",
+    "f1_score": "0.4658",
+    "auc_roc": "0.8943",
+    "95% Conf.": "[0.4791, 0.6758]",
+    "McNemar\u2019s p-value": "0.0000",
+    "Remark:": "Base (Adaboost) is Superior"
+}
